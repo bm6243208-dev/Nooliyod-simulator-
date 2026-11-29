@@ -1,0 +1,10 @@
+{
+  "name": "nooliyodu-simulator",
+  "version": "1.0.0",
+  "description": "Nooliyodu Simulator - 3D open world RP game with live multiplayer",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
